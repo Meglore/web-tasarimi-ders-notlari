@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sözde öğeler</title>
+  <style>
+    .ornek::before {
+      content: "[";
+    }
+
+    .ornek::after {
+      content: "]";
+    }
+
+    .haber {
+      width: 55%;
+    }
+
+    .haber::first-letter {
+      font-size: 2em;
+    }
+
+    .haber::first-line {
+      font-weight: bold;
+    }
+
+    .haber::selection {
+      background-color: gold;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <h1>Sözde öğeler</h1>
+
+  <h2>Başa ve sona eklenen içerik</h2>
+  <p class="ornek">CSS ders notları</p>
+  <p>Köşeli ayraçları CSS ekler. HTML’deki paragraf metni tek başına “CSS ders notları”dır.</p>
+
+  <h2>İlk harf, ilk satır ve seçim</h2>
+  <p class="haber">Bir paragrafın ilk harfini ve ilk satırını CSS ile ayrı ayrı biçimlendirebilirsin. Pencere daraldığında ilk satıra sığan kelimeler değişir.</p>
+  <p>Pencereyi daralt ve ilk satıra bak. Sonra paragrafta birkaç kelimeyi seç.</p>
+
+  <p><a href="./README.md">Hafta 10 ders notu</a></p>
+</body>
+</html>

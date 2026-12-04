@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konumlandırma ve katmanlar</title>
+  <style>
+    body {
+      margin-bottom: 55px;
+    }
+
+    .kart {
+      position: relative;
+      border: 1px solid gray;
+      padding: 12px;
+      height: 70px;
+    }
+
+    .etiket {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background-color: lightyellow;
+      padding: 4px;
+    }
+
+    .kaydirma-alani {
+      height: 120px;
+      overflow: auto;
+      border: 1px solid gray;
+      padding: 0 8px;
+    }
+
+    .yapiskan {
+      position: sticky;
+      top: 0;
+      margin: 0;
+      background-color: lightblue;
+      padding: 5px;
+    }
+
+    .sabit {
+      position: fixed;
+      right: 12px;
+      bottom: 12px;
+      background-color: lightyellow;
+      border: 1px solid gray;
+      padding: 5px;
+    }
+
+    .katmanlar {
+      position: relative;
+      height: 95px;
+    }
+
+    .birinci, .ikinci {
+      position: absolute;
+      width: 105px;
+      height: 44px;
+      padding: 5px;
+    }
+
+    .birinci {
+      top: 5px;
+      left: 10px;
+      background-color: lightblue;
+      z-index: 1;
+    }
+
+    .ikinci {
+      top: 22px;
+      left: 50px;
+      background-color: lightgreen;
+      z-index: 2;
+    }
+  </style>
+</head>
+<body>
+  <h1>Konumlandırma ve katmanlar</h1>
+
+  <h2>relative ve absolute</h2>
+  <div class="kart">
+    <p>Kart içeriği</p>
+    <span class="etiket">Yeni</span>
+  </div>
+  <p>Kartın <code>position: relative</code> kuralını kapat ve etiketin konumunu gözle.</p>
+
+  <h2>sticky</h2>
+  <div class="kaydirma-alani">
+    <p>İlk paragraf</p>
+    <p class="yapiskan">Yapışkan başlık</p>
+    <p>CSS seçicileri</p>
+    <p>Sözde öğeler</p>
+    <p>Dönüşüm ve geçiş</p>
+    <p>Sayfa akışı</p>
+    <p>Konumlandırma</p>
+  </div>
+  <p>Kutunun içinde aşağı kaydır. Başlık, üst kenara gelince orada kalır.</p>
+
+  <h2>z-index</h2>
+  <div class="katmanlar">
+    <div class="birinci">Birinci kutu</div>
+    <div class="ikinci">İkinci kutu</div>
+  </div>
+  <p>Birinci kutuya <code>z-index: 3</code> ver. Üstte görünen kutu değişir.</p>
+
+  <h2>fixed</h2>
+  <p>Ana sayfayı kaydırdığında sağ alttaki kutu aynı yerde kalır.</p>
+  <div class="sabit">Sabit kutu</div>
+
+  <p><a href="./README.md">Hafta 10 ders notu</a></p>
+</body>
+</html>

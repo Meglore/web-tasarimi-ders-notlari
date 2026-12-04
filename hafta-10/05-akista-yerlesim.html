@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sayfa akışı ve ölçüler</title>
+  <style>
+    .oge {
+      background-color: lightblue;
+      width: 110px;
+      height: 36px;
+      border: 1px solid navy;
+    }
+
+    .blok span {
+      display: block;
+    }
+
+    .satir-ici span {
+      display: inline;
+    }
+
+    .satir-ici-blok span {
+      display: inline-block;
+    }
+
+    .olcu {
+      width: 80%;
+      border: 1px solid gray;
+    }
+
+    .sabit {
+      width: 120px;
+      background-color: lightblue;
+    }
+
+    .oranli {
+      width: 50%;
+      background-color: lightgreen;
+    }
+
+    html {
+      font-size: 16px;
+    }
+
+    .yazi {
+      font-size: 20px;
+    }
+
+    .ust-ogeye-gore {
+      font-size: 1.2em;
+    }
+
+    .koke-gore {
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Sayfa akışı ve ölçüler</h1>
+
+  <h2>Blok, satır içi ve satır içi blok</h2>
+
+  <h3>block</h3>
+  <div class="blok">
+    <span class="oge">Menü</span>
+    <span class="oge">İçerik</span>
+    <span class="oge">Duyuru</span>
+  </div>
+
+  <h3>inline</h3>
+  <div class="satir-ici">
+    <span class="oge">Menü</span>
+    <span class="oge">İçerik</span>
+    <span class="oge">Duyuru</span>
+  </div>
+
+  <h3>inline-block</h3>
+  <div class="satir-ici-blok">
+    <span class="oge">Menü</span>
+    <span class="oge">İçerik</span>
+    <span class="oge">Duyuru</span>
+  </div>
+  <p>Üç örnekte aynı genişlik ve yükseklik yazıyor. Kutuların görünümünü karşılaştır. Pencereyi daraltırsan son gruptaki kutular yer kalmadığında alt satıra geçer.</p>
+
+  <h2>Sabit ve oransal genişlik</h2>
+  <div class="olcu">
+    <p class="sabit">120 px</p>
+    <p class="oranli">Kapsayıcının %50’si</p>
+  </div>
+  <p>Pencereyi daralt ve iki genişliği karşılaştır.</p>
+
+  <h2>em ve rem</h2>
+  <div class="yazi">
+    <p class="ust-ogeye-gore">1.2em = 24 px. Üst öğenin yazı boyutu 20 px.</p>
+    <p class="koke-gore">1.2rem = 19,2 px. Kök öğenin yazı boyutu 16 px.</p>
+  </div>
+
+  <p><a href="./README.md">Hafta 10 ders notu</a></p>
+</body>
+</html>

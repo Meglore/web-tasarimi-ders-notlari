@@ -27,6 +27,7 @@ Bu depo; **Mustafa Kemal YAZLIK** tarafından **Yönetim Bilişim Sistemleri (YB
 | **07** | `CSS’e Giriş & Görsel Biçimlendirme`       | CSS ekleme yöntemleri, seçiciler ve öncelik, arka plan, kenarlık, metin ve kutu boşlukları | [İncele](./hafta-07/) |
 | **08** | `Vize Haftası & Hazırlık`                   | Konu anlatım özeti ve açıklamalı örnek vize sınavı                                      | [İncele](./hafta-08/) |
 | **09** | `Ders İşlenmedi`                           | Bu hafta ders işlenmedi                                                               | [İncele](./hafta-09/) |
+| **10** | `CSS Seçicileri, Etkileşim ve Yerleşim`     | Seçiciler, sözde sınıflar ve öğeler, dönüşüm, geçiş, display ve konumlandırma            | [İncele](./hafta-10/) |
 
 ---
 

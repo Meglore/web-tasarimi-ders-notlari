@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Durum seçicileri</title>
+  <style>
+    .dugme {
+      background-color: white;
+      border: 1px solid gray;
+      padding: 8px;
+    }
+
+    .dugme:hover {
+      background-color: lightblue;
+    }
+
+    .dugme:active {
+      background-color: lightgreen;
+    }
+
+    #not {
+      border: 3px dotted gray;
+      padding: 6px;
+    }
+
+    #not:focus {
+      border: 3px solid navy;
+      outline: 2px solid navy;
+    }
+  </style>
+</head>
+<body>
+  <h1>Durum seçicileri</h1>
+
+  <h2>Üzerine gelme ve basılı tutma</h2>
+  <button class="dugme" type="button">Deneme düğmesi</button>
+  <p>Düğmeye fareyle yaklaş, basılı tut ve bırak. Renk değişimini izle.</p>
+
+  <h2>Odak</h2>
+  <label for="not">Örnek metin</label>
+  <input id="not" type="text" placeholder="Örneğin CSS">
+  <p>Tab tuşuyla ya da tıklayarak alana geç. Noktalı kenarlık düz çizgiye dönüşür ve odak çizgisi görünür.</p>
+
+  <p><a href="./README.md">Hafta 10 ders notu</a></p>
+</body>
+</html>

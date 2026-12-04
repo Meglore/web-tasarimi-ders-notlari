@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dönüşüm ve geçiş</title>
+  <style>
+    .kutu {
+      background-color: lightblue;
+      width: 120px;
+      padding: 10px;
+      margin: 16px;
+      text-align: center;
+    }
+
+    .dondur:hover {
+      transform: rotate(20deg);
+    }
+
+    .buyut:hover {
+      transform: scale(1.1);
+    }
+
+    .yatay-buyut:hover {
+      transform: scaleX(1.2);
+    }
+
+    .genisleyen {
+      width: 40%;
+      padding: 10px;
+      background-color: lightblue;
+      transition: width 400ms ease, background-color 1s ease;
+    }
+
+    .genisleyen:hover {
+      width: 70%;
+      background-color: lightgreen;
+    }
+  </style>
+</head>
+<body>
+  <h1>Dönüşüm ve geçiş</h1>
+
+  <h2>Dönüşüm</h2>
+  <p>Fareyi kutuların üzerine sırayla getir ve görünümlerini karşılaştır.</p>
+  <div class="kutu dondur">Döndür</div>
+  <div class="kutu buyut">İki yönde büyüt</div>
+  <div class="kutu yatay-buyut">Yatay büyüt</div>
+
+  <h2>Geçiş</h2>
+  <p>Fareyi kutunun üzerine getir. Genişlik 400 ms, renk ise 1 saniyede değişir.</p>
+  <div class="genisleyen">Genişlik ve renk</div>
+  <p>Fareyi kutunun dışına çıkar. İlk genişliğe ve renge dönüşü izle.</p>
+
+  <p><a href="./README.md">Hafta 10 ders notu</a></p>
+</body>
+</html>

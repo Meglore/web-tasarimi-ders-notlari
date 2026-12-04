@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS seçicileri</title>
+  <style>
+    .kart {
+      border: 1px solid gray;
+      padding: 10px;
+    }
+
+    /* Kartın içindeki her paragraf. */
+    .kart p {
+      color: navy;
+    }
+
+    /* Yalnızca kartın doğrudan çocuğu olan paragraflar. */
+    .kart > p {
+      border-left: 3px solid navy;
+      padding-left: 8px;
+    }
+
+    /* İki sınıfa aynı kural uygulanır. */
+    .kart-basligi, .etiket {
+      background-color: lightyellow;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS seçicileri</h1>
+
+  <div class="kart">
+    <h2 class="kart-basligi">Kart başlığı</h2>
+    <p>Kartın doğrudan çocuğu olan paragraf.</p>
+    <div>
+      <p>Kartın içindeki ikinci kutunun paragrafı.</p>
+    </div>
+    <span class="etiket">Konu: CSS</span>
+  </div>
+
+  <p>Kartın dışındaki paragraf.</p>
+  <p>Dene: <code>.kart &gt; p</code> kuralındaki <code>&gt;</code> işaretini sil. İkinci paragrafın soluna da çizgi gelir.</p>
+
+  <p><a href="./README.md">Hafta 10 ders notu</a></p>
+</body>
+</html>
