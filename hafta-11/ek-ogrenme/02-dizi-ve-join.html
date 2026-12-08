@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ek öğrenme · Diziler ve join</title>
+</head>
+<body>
+  <h1>Ek öğrenme · Diziler ve join</h1>
+
+  <label for="ayirici">Öğeler arasına yazılacak ayırıcı</label>
+  <input id="ayirici" type="text" value=", ">
+  <button id="birlestir" type="button">Birleştir</button>
+
+  <label for="konu">Listeye eklenecek konu</label>
+  <input id="konu" type="text" value="Olaylar">
+  <button id="ekle" type="button">Konu ekle</button>
+
+  <p id="sonuc" role="status"></p>
+  <p>Dene. Ayırıcı olarak / gir. Ardından listeye Olaylar konusunu ekle ve öğe sayısına bak.</p>
+
+  <script>
+    const konular = ["Değişkenler", "Döngüler", "Fonksiyonlar"];
+    const ayirici = document.getElementById("ayirici");
+    const konuAlani = document.getElementById("konu");
+    const birlestirDugmesi = document.getElementById("birlestir");
+    const ekleDugmesi = document.getElementById("ekle");
+    const sonuc = document.getElementById("sonuc");
+
+    function listeyiYaz() {
+      sonuc.innerText = konular.join(ayirici.value) + " (" + konular.length + " öğe)";
+    }
+
+    birlestirDugmesi.addEventListener("click", listeyiYaz);
+    ekleDugmesi.addEventListener("click", function () {
+      const yeniKonu = konuAlani.value.trim();
+      if (yeniKonu === "") {
+        sonuc.innerText = "Eklenecek konu adını yaz.";
+        return;
+      }
+
+      konular.push(yeniKonu);
+      listeyiYaz();
+    });
+
+    listeyiYaz();
+  </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript hesap makinesi</title>
+  <style>
+    .hesap-alani {
+      display: flex;
+    }
+
+    .giris {
+      width: 70px;
+    }
+  </style>
+</head>
+<body>
+  <h1>JavaScript hesap makinesi</h1>
+
+  <p>İki tam sayı gir, işlemi seç ve Hesapla düğmesine bas.</p>
+
+  <div class="hesap-alani">
+    <div>
+      <label for="birinci-sayi">Birinci sayı</label><br>
+      <input id="birinci-sayi" class="giris" type="text" value="10">
+    </div>
+
+    <div>
+      <label for="operator">İşlem</label><br>
+      <select id="operator">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        <option value="%">%</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="ikinci-sayi">İkinci sayı</label><br>
+      <input id="ikinci-sayi" class="giris" type="text" value="3">
+    </div>
+  </div>
+
+  <p><button id="hesapla" type="button">Hesapla</button></p>
+  <p id="sonuc"></p>
+
+  <p>Dene. 10 % 3 işleminin sonucunu ve hesaplamadan sonra düğmenin
+    rengini gözle. DevTools’ta iki girişin .giris sınıfına bak.</p>
+
+  <script>
+    var birinciAlan = document.getElementById("birinci-sayi");
+    var ikinciAlan = document.getElementById("ikinci-sayi");
+    var operatorAlani = document.getElementById("operator");
+    var dugme = document.getElementById("hesapla");
+    var sonucAlani = document.getElementById("sonuc");
+
+    dugme.addEventListener("click", function () {
+      var sayi1 = parseInt(birinciAlan.value);
+      var sayi2 = parseInt(ikinciAlan.value);
+      var operator = operatorAlani.value;
+      var sonuc;
+
+      if (operator === "+") {
+        sonuc = sayi1 + sayi2;
+      } else if (operator === "-") {
+        sonuc = sayi1 - sayi2;
+      } else if (operator === "*") {
+        sonuc = sayi1 * sayi2;
+      } else if (operator === "/") {
+        sonuc = sayi1 / sayi2;
+      } else {
+        sonuc = sayi1 % sayi2;
+      }
+
+      sonucAlani.innerText = "Sonuç: " + sonuc;
+      dugme.style.backgroundColor = "red";
+    });
+
+    var girisler = document.querySelectorAll(".giris");
+    for (var i = 0; i < girisler.length; i++) {
+      girisler[i].style.color = "green";
+    }
+  </script>
+</body>
+</html>

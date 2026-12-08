@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ek öğrenme · Form ve geçerli girdi</title>
+</head>
+<body>
+  <h1>Ek öğrenme · Form ve geçerli girdi</h1>
+
+  <form id="toplama-formu">
+    <p>
+      <label for="birinci-sayi">Birinci tam sayı</label>
+      <input id="birinci-sayi" type="text" value="4">
+    </p>
+    <p>
+      <label for="ikinci-sayi">İkinci tam sayı</label>
+      <input id="ikinci-sayi" type="text" value="6">
+    </p>
+    <button type="submit">Topla</button>
+  </form>
+
+  <p id="sonuc" role="status"></p>
+  <p>Dene. İkinci alanda Enter tuşuna bas. Ardından bir alanı boş bırakıp tekrar dene.</p>
+
+  <script>
+    const form = document.getElementById("toplama-formu");
+    const birinciAlan = document.getElementById("birinci-sayi");
+    const ikinciAlan = document.getElementById("ikinci-sayi");
+    const sonuc = document.getElementById("sonuc");
+
+    form.addEventListener("submit", function (olay) {
+      olay.preventDefault();
+
+      const birinciMetin = birinciAlan.value.trim();
+      const ikinciMetin = ikinciAlan.value.trim();
+
+      if (birinciMetin === "" || ikinciMetin === "") {
+        sonuc.innerText = "İki alanı da doldur.";
+        return;
+      }
+
+      const sayi1 = Number(birinciMetin);
+      const sayi2 = Number(ikinciMetin);
+
+      if (!Number.isSafeInteger(sayi1) || !Number.isSafeInteger(sayi2)) {
+        sonuc.innerText = "Güvenli aralıkta iki tam sayı gir.";
+        return;
+      }
+
+      const toplam = sayi1 + sayi2;
+      if (!Number.isSafeInteger(toplam)) {
+        sonuc.innerText = "Toplam güvenli tam sayı aralığını aşıyor.";
+        return;
+      }
+
+      sonuc.innerText = "Toplam: " + toplam;
+    });
+  </script>
+</body>
+</html>

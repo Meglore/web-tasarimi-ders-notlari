@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fonksiyonlar ve dönüş değeri</title>
+</head>
+<body>
+  <h1>Fonksiyonlar ve dönüş değeri</h1>
+
+  <p>DevTools’ta Console sekmesini aç. İlk fonksiyon toplamı geri verir.
+    İkinci fonksiyon toplamı kendi içinde konsola yazar.</p>
+  <p>Dene. Sources sekmesinde topla(4, 2) çağrısının olduğu satıra
+    kesme noktası koy ve sayfayı yenile. Fonksiyonun içine adımlayıp
+    parametreleri incele.</p>
+
+  <script>
+    function topla(sayi1, sayi2) {
+      return sayi1 + sayi2;
+    }
+
+    function toplamiYaz(sayi1, sayi2) {
+      console.log(sayi1 + sayi2);
+    }
+
+    var toplam = topla(4, 2);
+    console.log(toplam); // 6
+
+    var donusDegeri = toplamiYaz(4, 2); // Konsola 6 yazar.
+    console.log(donusDegeri); // undefined
+  </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Koşullar ve döngüler</title>
+</head>
+<body>
+  <h1>Koşullar ve döngüler</h1>
+
+  <p>DevTools’ta Console sekmesini aç. Önce koşulun sonucunu,
+    ardından iki döngünün yazdığı değerleri incele.</p>
+  <p>Dene. sayi değerini 5 yap ve else dalının
+    çıktısına bak. Sonra iki döngüdeki &lt; 5 koşulunu
+    &lt; 3 olarak değiştir.</p>
+
+  <script>
+    var sayi = 8;
+    if (sayi % 2 === 0) {
+      console.log("Çift");
+    } else {
+      console.log("Tek");
+    }
+
+    console.log("for");
+    for (var i = 0; i < 5; i++) {
+      console.log(i);
+    }
+
+    console.log("while");
+    var sayac = 0;
+    while (sayac < 5) {
+      console.log(sayac);
+      sayac++;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ek öğrenme · Tür ve sayı dönüşümü</title>
+</head>
+<body>
+  <h1>Ek öğrenme · Tür ve sayı dönüşümü</h1>
+
+  <label for="girdi">Deneme metni</label>
+  <input id="girdi" type="text" value="12abc">
+  <button id="karsilastir" type="button">Dönüşümleri karşılaştır</button>
+  <pre id="sonuc" role="status"></pre>
+
+  <p>Dene. Önce 12abc, sonra 3.5 gir. Son olarak alanı boş bırakıp iki sonucun nasıl değiştiğine bak.</p>
+
+  <script>
+    const alan = document.getElementById("girdi");
+    const dugme = document.getElementById("karsilastir");
+    const sonuc = document.getElementById("sonuc");
+
+    dugme.addEventListener("click", function () {
+      const metin = alan.value;
+      const tamSayi = parseInt(metin, 10);
+      const sayi = Number(metin);
+
+      sonuc.innerText =
+        "Girdinin türü: " + typeof metin +
+        "\nparseInt sonucu: " + tamSayi +
+        "\nNumber sonucu: " + sayi +
+        "\nNumber sonucu NaN mı? " + Number.isNaN(sayi);
+    });
+  </script>
+</body>
+</html>

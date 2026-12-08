@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DOM, tıklama ve sayı okuma</title>
+</head>
+<body>
+  <h1>DOM, tıklama ve sayı okuma</h1>
+
+  <p>
+    <label for="birinci-sayi">Birinci sayı</label>
+    <input id="birinci-sayi" type="text" value="4">
+  </p>
+  <p>
+    <label for="ikinci-sayi">İkinci sayı</label>
+    <input id="ikinci-sayi" type="text" value="6">
+  </p>
+  <button id="karsilastir" type="button">Karşılaştır</button>
+
+  <p>Dene. Console sekmesini açıp düğmeye bas. Konsolda 46,
+    uyarı penceresinde 10 görünür. Sonra 22 ve
+    33 ile dene.</p>
+
+  <script>
+    function topla(sayi1, sayi2) {
+      return sayi1 + sayi2;
+    }
+
+    var dugme = document.getElementById("karsilastir");
+    var birinciAlan = document.getElementById("birinci-sayi");
+    var ikinciAlan = document.getElementById("ikinci-sayi");
+
+    dugme.addEventListener("click", function () {
+      var birinciMetin = birinciAlan.value;
+      var ikinciMetin = ikinciAlan.value;
+
+      console.log(topla(birinciMetin, ikinciMetin));
+      alert(topla(parseInt(birinciMetin), parseInt(ikinciMetin)));
+    });
+  </script>
+</body>
+</html>

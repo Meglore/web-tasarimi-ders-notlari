@@ -28,6 +28,7 @@ Bu depo; **Mustafa Kemal YAZLIK** tarafından **Yönetim Bilişim Sistemleri (YB
 | **08** | `Vize Haftası & Hazırlık`                   | Konu anlatım özeti ve açıklamalı örnek vize sınavı                                      | [İncele](./hafta-08/) |
 | **09** | `Ders İşlenmedi`                           | Bu hafta ders işlenmedi                                                               | [İncele](./hafta-09/) |
 | **10** | `CSS Seçicileri, Etkileşim ve Yerleşim`     | Seçiciler, sözde sınıflar ve öğeler, dönüşüm, geçiş, display ve konumlandırma            | [İncele](./hafta-10/) |
+| **11** | `JavaScript Temelleri, DOM ve Olaylar`    | Değişkenler, operatörler, koşullar, döngüler, fonksiyonlar ve hesap makinesi            | [İncele](./hafta-11/) |
 
 ---
 

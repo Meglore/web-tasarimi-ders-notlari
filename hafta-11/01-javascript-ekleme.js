@@ -1,0 +1,1 @@
+alert("Harici JavaScript çalıştı.");
