@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>jQuery · İki ipucunu birlikte gizleyelim</title>
+  <style>
+    body { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; font: 1.1rem/1.6 system-ui; }
+    button, input { font: inherit; padding: 0.3rem 0.6rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>İki ipucunu birlikte gizleyelim</h1>
+    <p>Hangi meyveyi tarif ediyoruz?</p>
+
+    <button type="button" id="gizle">İpuçlarını gizle</button>
+    <button type="button" id="goster">İpuçlarını göster</button>
+
+    <p class="ipucu">Kabuğu sarıdır.</p>
+    <p class="ipucu">Tadı ekşidir.</p>
+
+    <hr>
+    <p><strong>Sen dene.</strong> İkinci ipucundan class="ipucu" kısmını kaldır.
+      Sayfayı yenileyip ipuçlarını gizle. Hangi ipucu ekranda kaldı?</p>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+  <script>
+    $("#gizle").on("click", function () {
+      $(".ipucu").hide();
+    });
+
+    $("#goster").on("click", function () {
+      $(".ipucu").show();
+    });
+  </script>
+</body>
+</html>

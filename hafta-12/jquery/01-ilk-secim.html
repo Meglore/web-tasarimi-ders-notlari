@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>jQuery · Bir paragrafın yazısını değiştirelim</title>
+  <style>
+    body { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; font: 1.1rem/1.6 system-ui; }
+    button, input { font: inherit; padding: 0.3rem 0.6rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Bir paragrafın yazısını değiştirelim</h1>
+    <p>İlk satırda HTML dosyasına yazdığımız metin var. İkinci satırı jQuery değiştiriyor.</p>
+
+    <p>Merhaba!</p>
+    <p id="mesaj">Merhaba!</p>
+
+    <hr>
+    <p><strong>Sen dene.</strong> En alttaki betikte “Günaydın!” yerine “İyi akşamlar!” yaz.
+      Dosyayı kaydedip sayfayı yenile. İlk satır değişti mi?</p>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+  <script>
+    $("#mesaj").text("Günaydın!");
+  </script>
+</body>
+</html>

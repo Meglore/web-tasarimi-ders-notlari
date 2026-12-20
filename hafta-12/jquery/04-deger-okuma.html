@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>jQuery · Yazdığımız metni okuyalım</title>
+  <style>
+    body { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; font: 1.1rem/1.6 system-ui; }
+    button, input { font: inherit; padding: 0.3rem 0.6rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Yazdığımız metni okuyalım</h1>
+    <p>Kutuya bir kelime yaz ve butona bas.</p>
+
+    <label for="kelime">Kelime</label>
+    <input type="text" id="kelime" size="12">
+    <button type="button" id="aktar">Metni aktar</button>
+
+    <p>Sonuç</p>
+    <p id="sonuc" aria-live="polite">Yazdığın kelime burada görünecek.</p>
+
+    <hr>
+    <p><strong>Sen dene.</strong> Önce “elma” yazıp aktar. Sonra kutuya “armut” yaz.
+      Butona tekrar basmadan önce sonuçta hangi kelime var?</p>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+  <script>
+    $("#aktar").on("click", function () {
+      const kelime = $("#kelime").val();
+      $("#sonuc").text(kelime);
+    });
+  </script>
+</body>
+</html>

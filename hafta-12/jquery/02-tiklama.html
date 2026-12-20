@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>jQuery · Butona basınca cevabı gösterelim</title>
+  <style>
+    body { max-width: 40rem; margin: 2rem auto; padding: 0 1rem; font: 1.1rem/1.6 system-ui; }
+    button, input { font: inherit; padding: 0.3rem 0.6rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Butona basınca cevabı gösterelim</h1>
+    <p>Bir haftada kaç gün vardır?</p>
+    <button type="button" id="goster">Cevabı göster</button>
+    <p id="cevap" aria-live="polite">Cevap burada görünecek.</p>
+
+    <hr>
+    <p><strong>Sen dene.</strong> Önce sayfayı yenile. Sonra butona bas.
+      Cevap tam olarak ne zaman göründü?</p>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+  <script>
+    $("#goster").on("click", function () {
+      $("#cevap").text("Bir haftada 7 gün vardır.");
+    });
+  </script>
+</body>
+</html>
