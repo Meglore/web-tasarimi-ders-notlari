@@ -30,6 +30,7 @@ Bu depo; **Mustafa Kemal YAZLIK** tarafından **Yönetim Bilişim Sistemleri (YB
 | **10** | `CSS Seçicileri, Etkileşim ve Yerleşim`     | Seçiciler, sözde sınıflar ve öğeler, dönüşüm, geçiş, display ve konumlandırma            | [İncele](./hafta-10/) |
 | **11** | `JavaScript Temelleri, DOM ve Olaylar`    | Değişkenler, operatörler, koşullar, döngüler, fonksiyonlar ve hesap makinesi            | [İncele](./hafta-11/) |
 | **12** | `Bootstrap ve jQuery’ye Giriş`              | Bootstrap ile hazır sınıflar ve sütunlar, jQuery ile öğe seçimi ve tıklama olayları    | [İncele](./hafta-12/) |
+| **13** | `Ders İşlenmedi`                           | Bu hafta ders işlenmedi                                                               | [İncele](./hafta-13/) |
 
 ---
 
